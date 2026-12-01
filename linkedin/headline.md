@@ -1,9 +1,9 @@
 # LinkedIn headline
 
 ## Principal
-Desenvolvedor Full Stack Júnior | TypeScript, React, Next.js e Node.js | Engenharia da Computação
+Desenvolvedor Full Stack | TypeScript, Next.js, React e Node.js | SaaS de saúde web e mobile | Fundador da Kosmel Studios, estúdio indie de jogos | Engenharia da Computação – UNIFESP
 
 ## Alternativas
-Desenvolvedor Full Stack | Engenharia da Computação - UNIFESP | TypeScript, React, Node.js e PostgreSQL
+Desenvolvedor Full Stack | TypeScript, Next.js, React e Node.js | SaaS de saúde web e mobile | Fundador da Kosmel Studios
 
-Full Stack Developer Jr | Computer Engineering - UNIFESP | TypeScript, React, Node.js and Cloud
+Full Stack Developer | TypeScript, Next.js, React and Node.js | Web and mobile health SaaS | Founder of Kosmel Studios, an indie game studio | Computer Engineering student at UNIFESP

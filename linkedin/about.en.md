@@ -1,17 +1,17 @@
-I'm an early-career full stack developer, a Computer Engineering student at UNIFESP, and I hold a Bachelor's degree in Science and Technology.
+I'm a full-stack developer, a Computer Engineering student at UNIFESP, and I hold a Bachelor's degree in Science and Technology.
 
-I currently work at ControlLed across software development and product organization for digital initiatives, connecting requirements, technical documentation, backlog structure and implementation. My work includes supporting discovery, MVP definition, SRS/FRD creation and review, user stories, acceptance criteria, prioritization matrices and backlog structuring in Azure DevOps, working with both technical and business stakeholders.
+At Control Led, I develop a health SaaS with a web version, iOS and Android apps, and a dedicated area for clinics. I work end to end, from requirements to release: data modeling, the TypeScript API, the Next.js web app, PostgreSQL, automated tests, and CI/CD in Azure DevOps. I also bridge product and engineering through SRS documents, user stories, acceptance criteria, and backlog management, working directly with technical and business stakeholders.
 
-I use AI as a supervised support tool to accelerate meeting transcript analysis, decision summaries, document comparison, text review and knowledge organization. I see AI as a way to improve productivity and clarity, not as a replacement for technical understanding.
+Privacy is part of my day-to-day work: I handle health data under the LGPD (Brazil's data protection law), working on account deletion, photo metadata removal, and audit trails.
 
-Before ControlLed, I worked as a full-stack development intern at MBA No Brainer / Blue Exams / The Mindville, contributing to production web applications using Next.js, React, Node.js, PostgreSQL, Prisma, NextAuth, Stripe, AWS, Linux, Nginx and Docker. I contributed to a subscription mock exam platform, landing pages, integrations, Chatwoot and deployment/operations routines.
+I use AI as a tool for productivity and clarity, not as a substitute for technical understanding. In development, that always comes with a process: understanding the problem, reviewing what was generated, and testing and validating before integrating.
 
-I also develop, when time allows, a mobile game in Unity/C# as a personal project, exploring vehicle physics, touch controls, procedural traffic, audio systems and score loops.
+Before Control Led, I interned at MBA No Brainer / Blue Exams / The Mindville, working on production web applications with Next.js, React, Node.js, PostgreSQL, Prisma, NextAuth, Stripe, AWS, Linux, Nginx, and Docker. I contributed to areas such as a subscription-based mock exam platform, a landing page, integrations, Chatwoot, and deployment and operations routines.
 
-I have a hands-on and self-directed profile. I enjoy understanding the problem before coding, turning scattered information into actionable backlog items and improving software engineering fundamentals such as architecture practices, SOLID, design patterns, clean architecture, data modeling and secure system integration.
+I'm also the founder of Kosmel Studios, a two-person independent game studio, where I handle programming, design, and production for ROLL CALL, our first game: a first-person psychological horror game made in Unity and C#, in development for PC. At the studio, the process includes a backlog in Azure DevOps, nearly 150 documented design decisions, and more than 2,000 automated tests.
 
-Technologies and tools:
-TypeScript - React - Next.js - Node.js - PostgreSQL - Prisma - AWS - Docker - Linux - Azure DevOps - Unity/C#
+I'm a hands-on, self-directed learner. I like to understand the problem before writing code, turn scattered information into an actionable backlog, and keep improving my software engineering fundamentals, such as architecture (Clean Architecture), SOLID, design patterns, data modeling, and secure integration between systems.
 
-Portfolio and projects:
-github.com/rkosmel
+Technologies and tools: TypeScript • Next.js • React • Node.js and Bun • tRPC • Drizzle • PostgreSQL • Redis • Docker • Linux • AWS • Azure DevOps • Unity/C#
+
+Portfolio and projects: github.com/rkosmel · kosmelstudios.com
