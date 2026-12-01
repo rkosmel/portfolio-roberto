@@ -4,7 +4,6 @@
     "name": "Roberto Santos Mazutti Kosmel",
     "label": "Desenvolvedor Full Stack",
     "email": "rs.kosmel@gmail.com",
-    "phone": "+55 19 98926-3577",
     "url": "https://github.com/rkosmel",
     "location": {
       "city": "São José dos Campos",
@@ -75,8 +74,7 @@
       "institution": "UNIFESP — Universidade Federal de São Paulo (São José dos Campos)",
       "area": "Engenharia de Computação",
       "studyType": "Graduação (em andamento)",
-      "startDate": "2024",
-      "endDate": "2026"
+      "startDate": "2024"
     },
     {
       "institution": "UNIFESP — Universidade Federal de São Paulo (São José dos Campos)",
