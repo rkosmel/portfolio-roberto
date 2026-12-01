@@ -5,23 +5,27 @@
 
 - GitHub: https://github.com/rkosmel
 - LinkedIn: https://www.linkedin.com/in/robertokosmel/
+- Kosmel Studios: https://kosmelstudios.com
 - Localização: São José dos Campos, SP
-- Contato: rs.kosmel@gmail.com | +55 19 98926-3577
+- Contato: rs.kosmel@gmail.com
 
 Este repositório reúne currículo, textos de LinkedIn, materiais de portfólio e case studies públicos.
 
 Importante:
 - Não inclui código proprietário de terceiros.
 - Não inclui credenciais, chaves, dados sensíveis ou documentação interna.
-- A experiência atual na ControlLed é descrita em alto nível por confidencialidade.
+- A experiência atual na Control Led é descrita em alto nível por confidencialidade.
+- O código do ROLL CALL é privado; o case study do jogo cobre só o contexto público e o processo.
 
 ## Perfil Atual
 
-Sou Desenvolvedor Full Stack Júnior, estudante de Engenharia da Computação na UNIFESP e formado em Bacharelado em Ciência e Tecnologia.
+Sou desenvolvedor full stack, estudante de Engenharia de Computação na UNIFESP e formado em Bacharelado em Ciência e Tecnologia.
 
-Atualmente atuo na ControlLed em iniciativas digitais que conectam desenvolvimento de software, produto, requisitos, documentação, discovery e organização de backlog. Minha stack principal envolve TypeScript, React/Next.js, Node.js, PostgreSQL, AWS e ferramentas de produto como Azure DevOps.
+Desde abril de 2026, trabalho na Control Led em um SaaS de saúde com versão web, apps para iOS e Android e área para clínicas. Atuo do requisito à publicação: modelagem de dados, API em TypeScript, web em Next.js e React, PostgreSQL, testes automatizados, revisão de código e CI/CD no Azure DevOps. Também faço a ponte entre produto e engenharia, com SRS, user stories, critérios de aceitação e backlog. Como o produto lida com dados de saúde, privacidade e LGPD fazem parte do dia a dia.
 
-Também uso IA de forma supervisionada para acelerar análise de transcrições, síntese de decisões, comparação de documentos, revisão de textos e organização de conhecimento técnico.
+Sou fundador da Kosmel Studios, um estúdio independente de jogos formado por duas pessoas, criado em julho de 2026. Lá faço a programação, o design e a produção do ROLL CALL, nosso primeiro jogo: um terror psicológico em primeira pessoa, em Unity e C#, em desenvolvimento para PC.
+
+Uso IA como ferramenta, não como substituta de entendimento técnico, e sempre com processo: entender o problema, revisar o que foi gerado, testar e validar antes de integrar.
 
 ## Como Usar Este Portfólio
 
@@ -41,16 +45,18 @@ Também uso IA de forma supervisionada para acelerar análise de transcrições,
 
 | Frente | Descrição pública | Tecnologias / práticas |
 |--------|-------------------|------------------------|
-| ControlLed | Atuação atual como Desenvolvedor Full Stack Júnior em iniciativas digitais, requisitos, documentação, discovery e backlog | TypeScript, produto, Azure DevOps, SRS/FRD, user stories, IA aplicada |
+| Control Led | Desenvolvedor full stack desde abril de 2026, em um SaaS de saúde com versão web, apps para iOS e Android e área para clínicas, do requisito à publicação | TypeScript, Next.js, React, Bun, Hono, tRPC, Drizzle, PostgreSQL, Zod; monorepo com Clean Architecture; testes unitários, de integração e de mutação; CI/CD e backlog no Azure DevOps; LGPD |
+| Kosmel Studios / ROLL CALL | Fundador, desde julho de 2026, de um estúdio independente de jogos formado por duas pessoas; programação, design e produção do ROLL CALL, terror psicológico em primeira pessoa para PC, em desenvolvimento | Unity, C#, testes EditMode (NUnit), backlog no Azure DevOps, decisões de design documentadas; site do estúdio em Astro |
 | Blue Exams | Plataforma de simulados por assinatura em produção | Next.js, React, Node.js, PostgreSQL, Prisma, NextAuth, Stripe, AWS |
 | The Mindville | Plataforma voltada a métricas de engajamento educacional | Next.js, PostgreSQL, performance de consultas |
 | MBA No Brainer | Migrações, automações, suporte técnico e operação | Docker, AWS, Linux, Nginx, Chatwoot, Twilio |
-| McIntosh V8 | Projeto pessoal de jogo mobile de direção | Unity, C#, URP, Input System, física de veículos |
+| McIntosh V8 | Projeto pessoal anterior: jogo mobile de direção (pausado) | Unity, C#, URP, Input System, física de veículos |
 
 ## Case Studies
 
 Os textos finais ficam em `./case-studies/`:
 
+- `./case-studies/kosmel-studios-roll-call.md`
 - `./case-studies/mba-no-brainer.md`
 - `./case-studies/blueexams-landing.md`
 - `./case-studies/blueexams-mock-exam-platform.md`
@@ -58,7 +64,7 @@ Os textos finais ficam em `./case-studies/`:
 - `./case-studies/mba-no-brainer-chatwoot.md`
 - `./case-studies/mba-no-brainer-automation.md`
 
-Por confidencialidade, a fase ControlLed não possui case study detalhado neste repositório. Qualquer texto público sobre essa experiência deve permanecer em nível profissional e agregado.
+Por confidencialidade, a fase Control Led não possui case study detalhado neste repositório. Qualquer texto público sobre essa experiência deve permanecer em nível profissional e agregado.
 
 ## Currículo
 
@@ -78,6 +84,6 @@ Por confidencialidade, a fase ControlLed não possui case study detalhado neste 
 ## Status
 
 - Documentos profissionais versionados em PT e EN.
-- Case studies públicos focados em experiências anteriores.
+- Case studies públicos das experiências anteriores e do processo da Kosmel Studios no ROLL CALL.
 - Experiência atual descrita com cuidado para não expor informações internas.
-- Última atualização: fase ControlLed + projeto Unity pessoal.
+- Última atualização: dezembro de 2026, com a fase atual na Control Led e a Kosmel Studios / ROLL CALL.

@@ -1,6 +1,9 @@
 \documentclass[a4paper,10pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
 \usepackage[margin=0.62in]{geometry}
 \usepackage{xcolor}
 \usepackage{titlesec}
@@ -30,7 +33,7 @@
 \begin{center}
     {\Huge \textbf{Roberto Santos Mazutti Kosmel}} \\
     \vspace{1mm}
-    {\large Junior Full Stack Developer} \\
+    {\large Full Stack Developer} \\
     \vspace{1mm}
     São José dos Campos, SP \textbar{} \href{mailto:rs.kosmel@gmail.com}{\texttt{rs.kosmel@gmail.com}} \textbar{} +55\,19\,98926-3577 \\
     \href{https://www.linkedin.com/in/robertokosmel/}{\texttt{linkedin.com/in/robertokosmel}} \textbar{} \href{https://github.com/rkosmel}{\texttt{github.com/rkosmel}}
@@ -39,14 +42,25 @@
 \vspace{1.5mm}
 
 \section*{Summary}
-Junior Full Stack Developer with experience in production web applications and current work on software development, requirements, documentation, discovery and backlog organization. Main stack: TypeScript, React/Next.js, Node.js, PostgreSQL, AWS and Azure DevOps; I use AI as a supervised support tool for analysis and documentation.
+I currently work on a web and mobile health SaaS, from requirements to release, with TypeScript, Next.js, React, Node.js and PostgreSQL. I also founded Kosmel Studios, an indie game studio, where I develop ROLL CALL in Unity and C\#. I use AI as a tool, not as a substitute for technical understanding, always with review and testing.
 
 \section*{Experience}
-\textbf{Junior Full Stack Developer -- Contractor} --- ControlLed \hfill Apr 2026 -- Present \\
+\textbf{Full Stack Developer} --- Control Led \hfill Apr 2026 -- Present \\
 \begin{itemize}
-    \item Supported discovery, MVP definition, requirements organization and high-level functional/technical documentation.
-    \item Created and reviewed SRS, FRD, user stories, acceptance criteria, prioritization matrices and presentations.
-    \item Structured backlog items in Azure DevOps and used supervised AI workflows for transcript analysis, decision summaries and document review.
+    \item Health SaaS with a web version, iOS and Android apps and a clinic area. Work spans every stage: requirements, data modeling, API, web, testing, code review and release.
+    \item Next.js and React web app: patient area, photo gallery and comparison over time, share links with access codes for doctors, admin console and plan screens.
+    \item TypeScript API (Bun, Hono, tRPC, Drizzle and PostgreSQL) in a monorepo with Clean Architecture and SOLID. Unit tests, integration tests against a real database and mutation tests, with CI/CD on Azure DevOps.
+    \item Privacy and LGPD (Brazil's data protection law): end-to-end account deletion, EXIF and GPS removal from photos and an auditable activity history.
+    \item Free and Plus plans: plan rules, in-app purchases, and App Store and Google Play setup.
+    \item SRS, user stories, acceptance criteria and backlog, working directly with the business and engineering teams.
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{Founder} --- Kosmel Studios (\href{https://kosmelstudios.com}{\texttt{kosmelstudios.com}}) \hfill Jul 2026 -- Present \\
+\begin{itemize}
+    \item Two-person independent game studio. Programming, design and production of ROLL CALL, the studio's first game: first-person psychological horror in Unity and C\#, in development for PC.
+    \item Studio process: backlog in Azure DevOps (epics, features, stories and tasks), nearly 150 documented design decisions and more than 2,000 automated tests (EditMode, NUnit).
 \end{itemize}
 
 \vspace{1mm}
@@ -67,33 +81,26 @@ Junior Full Stack Developer with experience in production web applications and c
 \end{itemize}
 
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r}
-    \textbf{McIntosh V8 --- Mobile game in Unity} & 2026 \\
-\end{tabular*}
-\begin{itemize}
-    \item Personal Unity/C\# project with vehicle physics, touch controls, endless road, procedural traffic, audio and scoring.
-\end{itemize}
-
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r}
     \textbf{C language compiler} & 2024 \\
 \end{tabular*}
 \begin{itemize}
-    \item C compiler for a C-- language with lexical, syntactic and semantic analysis, intermediate code generation and RISC processor in Verilog.
+    \item C compiler for a C-{}- language with lexical, syntactic and semantic analysis, intermediate code generation and RISC processor in Verilog.
 \end{itemize}
 
 \section*{Education}
-\textbf{Federal University of São Paulo (UNIFESP)} --- Computer Engineering (in progress) \hfill 2024 -- Expected Jun 2027 \\
+\textbf{Federal University of São Paulo (UNIFESP)} --- Computer Engineering (in progress) \hfill 2024 -- 2026 \\
 \textbf{Federal University of São Paulo (UNIFESP)} --- Science and Technology (BSc) \hfill 2021 -- 2023
 
 \section*{Skills}
 \begin{itemize}
-    \item \textbf{Web}: TypeScript/JavaScript, React, Next.js, Node.js, Express, HTML5, CSS3, Tailwind CSS, REST APIs
-    \item \textbf{Data, Cloud \& DevOps}: SQL, PostgreSQL, Prisma, DBeaver, AWS, Docker, Nginx, Linux
-    \item \textbf{Product, Requirements \& AI}: discovery, SRS, FRD, user stories, acceptance criteria, backlog, Azure DevOps, transcript analysis, decision summaries
-    \item \textbf{Other}: Python, C/C++, Unity, C\#, URP, Input System, vehicle physics
+    \item \textbf{Web \& Backend}: TypeScript, Next.js, React, Node.js, Bun, tRPC, Hono, Zod, NextAuth, Stripe, Astro
+    \item \textbf{Data, Cloud \& DevOps}: PostgreSQL, Redis, Drizzle, Prisma, Docker, Linux, AWS, Nginx, Azure DevOps
+    \item \textbf{Practices}: Clean Architecture, SOLID, automated testing, code review, CI/CD, SRS, user stories, backlog
+    \item \textbf{Games}: Unity, C\#, EditMode tests with NUnit
 \end{itemize}
 
 \section*{Languages}
-Portuguese (Native) \textbar{} English (Advanced -- technical reading and communication)
+Portuguese (Native) \textbar{} English (Full professional proficiency)
 
 \section*{Activities}
 University basketball team captain, with experience organizing practices, group communication and competition participation.

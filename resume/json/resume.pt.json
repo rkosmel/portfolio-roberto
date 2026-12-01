@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Roberto Santos Mazutti Kosmel",
-    "label": "Desenvolvedor Full Stack Júnior",
+    "label": "Desenvolvedor Full Stack",
     "email": "rs.kosmel@gmail.com",
     "phone": "+55 19 98926-3577",
     "url": "https://github.com/rkosmel",
@@ -23,19 +23,37 @@
         "url": "https://www.linkedin.com/in/robertokosmel/"
       }
     ],
-    "summary": "Desenvolvedor Full Stack Júnior com experiência em aplicações web em produção e atuação atual em iniciativas digitais envolvendo desenvolvimento, requisitos, documentação, discovery e organização de backlog. Trabalho principalmente com TypeScript, React/Next.js, Node.js, PostgreSQL, AWS e ferramentas de produto, usando IA como apoio supervisionado para acelerar análise, documentação e organização de conhecimento."
+    "summary": "Desenvolvedor Full Stack com experiência em aplicações web em produção. Hoje atuo em um SaaS de saúde com versão web, apps para iOS e Android e área para clínicas, do requisito à publicação, com TypeScript, Next.js, React, Node.js e PostgreSQL. Também sou fundador da Kosmel Studios, estúdio indie de jogos, onde faço a programação, o design e a produção do ROLL CALL, em Unity e C#. Uso IA como ferramenta, não como substituta de entendimento técnico, e sempre com processo: entender o problema, revisar, testar e validar antes de integrar."
   },
   "work": [
     {
-      "name": "ControlLed",
-      "position": "Desenvolvedor Full Stack Júnior PJ",
+      "name": "Control Led",
+      "position": "Desenvolvedor Full Stack",
       "startDate": "2026-04-01",
-      "summary": "Atuação em desenvolvimento de software e organização de produto para iniciativas digitais, com foco em requisitos, documentação, discovery e estruturação de backlog.",
+      "summary": "Desenvolvimento de um SaaS de saúde com versão web, apps para iOS e Android e área para clínicas. Atuação em todas as etapas: requisito, modelagem de dados, API, web, testes, revisão de código e publicação.",
       "highlights": [
-        "Apoio em discovery, definição de MVP, organização de requisitos e documentação funcional/técnica de alto nível.",
-        "Criação e revisão de SRS, FRD, user stories, critérios de aceitação, matrizes de priorização e apresentações para alinhamento entre áreas técnicas e de negócio.",
-        "Estruturação de backlog no Azure DevOps, apoiando a passagem de documentação de produto para itens acionáveis de desenvolvimento.",
-        "Uso supervisionado de IA para análise de transcrições, síntese de decisões, comparação de documentos, revisão de textos e apoio ao estudo técnico."
+        "Web em Next.js e React: área do paciente, galeria e comparação de fotos ao longo do tempo, links de compartilhamento com código de acesso para médicos, console administrativo e telas de plano.",
+        "API em TypeScript com Bun, Hono, tRPC, Drizzle ORM e PostgreSQL, em monorepo com Clean Architecture e SOLID, validação com Zod e interface em português e inglês.",
+        "Privacidade e LGPD: fluxo completo de exclusão de conta, remoção de metadados das fotos (EXIF e GPS) sem perda de qualidade, histórico de atividade auditável e apoio técnico na adequação dos Termos e da Política de Privacidade.",
+        "Planos e assinaturas: regras dos planos Free e Plus, compras pelas lojas e configuração da App Store e do Google Play.",
+        "Site institucional em Astro, bilíngue, com foco em desempenho e SEO.",
+        "Qualidade: testes unitários, de integração com banco real e de mutação, revisão de código, QA antes de cada entrega e CI/CD no Azure DevOps.",
+        "Produto: SRS, user stories, critérios de aceitação e backlog no Azure DevOps, em contato direto com o negócio e com o time técnico.",
+        "Desenvolvimento assistido por IA com processo: revisão independente, testes e QA antes de integrar."
+      ]
+    },
+    {
+      "name": "Kosmel Studios",
+      "position": "Fundador",
+      "url": "https://kosmelstudios.com",
+      "startDate": "2026-07",
+      "summary": "Estúdio independente de jogos, de duas pessoas, no Brasil. Programação, design e produção do ROLL CALL, o primeiro jogo do estúdio.",
+      "highlights": [
+        "ROLL CALL: terror psicológico em primeira pessoa, em Unity e C#, em desenvolvimento para PC.",
+        "Backlog no Azure DevOps com épicos, features, histórias e tarefas.",
+        "Perto de 150 decisões de design documentadas.",
+        "Mais de 2 mil testes automatizados em EditMode, com NUnit.",
+        "Site do estúdio em Astro, em português e inglês."
       ]
     },
     {
@@ -58,7 +76,7 @@
       "area": "Engenharia de Computação",
       "studyType": "Graduação (em andamento)",
       "startDate": "2024",
-      "endDate": "2027-06"
+      "endDate": "2026"
     },
     {
       "institution": "UNIFESP — Universidade Federal de São Paulo (São José dos Campos)",
@@ -70,36 +88,28 @@
   ],
   "skills": [
     {
-      "name": "Backend",
-      "keywords": ["Node.js", "Express", "TypeScript/JavaScript", "Python", "C/C++", "REST APIs"]
+      "name": "Web e back-end",
+      "keywords": ["TypeScript", "Next.js", "React", "Node.js", "Bun", "tRPC", "Hono", "Zod", "NextAuth", "Stripe", "Astro"]
     },
     {
-      "name": "Frontend",
-      "keywords": ["React", "Next.js", "TypeScript/JavaScript", "HTML5", "CSS3", "Tailwind CSS"]
-    },
-    {
-      "name": "Banco de Dados & Análise",
-      "keywords": ["SQL", "PostgreSQL", "Prisma", "JSON", "DBeaver", "Modelagem de dados", "Análise de dados"]
+      "name": "Banco de dados",
+      "keywords": ["PostgreSQL", "Redis", "Drizzle", "Prisma"]
     },
     {
       "name": "Cloud & DevOps",
-      "keywords": ["AWS", "Docker", "Nginx", "Linux"]
+      "keywords": ["Docker", "Linux", "AWS", "Nginx", "Azure DevOps", "CI/CD"]
     },
     {
-      "name": "Produto & Requisitos",
-      "keywords": ["Product discovery", "SRS", "FRD", "User stories", "Critérios de aceitação", "Backlog", "T-shirt sizing", "Azure DevOps"]
+      "name": "Qualidade e arquitetura",
+      "keywords": ["Clean Architecture", "SOLID", "Monorepo", "Testes unitários", "Testes de integração", "Testes de mutação", "Revisão de código", "QA"]
     },
     {
-      "name": "IA Aplicada",
-      "keywords": ["Análise de transcrições", "Síntese de decisões", "Comparação de documentos", "Documentação técnica", "Organização de conhecimento"]
+      "name": "Produto e privacidade",
+      "keywords": ["SRS", "User stories", "Critérios de aceitação", "Backlog", "LGPD"]
     },
     {
-      "name": "Automação & Integrações",
-      "keywords": ["Stripe", "NextAuth", "Chatwoot", "Twilio", "Zapier", "n8n"]
-    },
-    {
-      "name": "Game Development",
-      "keywords": ["Unity", "C#", "URP", "Input System", "Física de veículos"]
+      "name": "Desenvolvimento de jogos",
+      "keywords": ["Unity", "C#", "NUnit"]
     }
   ],
   "languages": [
@@ -109,7 +119,7 @@
     },
     {
       "language": "Inglês",
-      "fluency": "Avançado – leitura técnica e comunicação"
+      "fluency": "Fluente"
     }
   ],
   "projects": [
@@ -126,7 +136,7 @@
     },
     {
       "name": "McIntosh V8 — Jogo mobile em Unity",
-      "description": "Projeto pessoal de jogo mobile de direção em Unity/C#, com pista infinita, tráfego procedural, controles touch, áudio e pontuação.",
+      "description": "Projeto pessoal anterior (pausado): jogo mobile de direção em Unity/C#, com pista infinita, tráfego procedural, controles touch, áudio e pontuação.",
       "highlights": [
         "Implementação de movimentação de veículo com física, aceleração, frenagem, direção por volante virtual e fallback por teclado.",
         "Criação de sistemas de pista infinita, spawn/limpeza de NPCs, score por distância/velocidade, áudio e tela de game over."

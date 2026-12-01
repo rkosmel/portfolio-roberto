@@ -1,6 +1,9 @@
 \documentclass[a4paper,10pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
 \usepackage[margin=0.62in]{geometry}
 \usepackage{xcolor}
 \usepackage{titlesec}
@@ -30,7 +33,7 @@
 \begin{center}
     {\Huge \textbf{Roberto Santos Mazutti Kosmel}} \\
     \vspace{1mm}
-    {\large Desenvolvedor Full Stack Júnior} \\
+    {\large Desenvolvedor Full Stack} \\
     \vspace{1mm}
     São José dos Campos, SP \textbar{} \href{mailto:rs.kosmel@gmail.com}{\texttt{rs.kosmel@gmail.com}} \textbar{} +55\,19\,98926-3577 \\
     \href{https://www.linkedin.com/in/robertokosmel/}{\texttt{linkedin.com/in/robertokosmel}} \textbar{} \href{https://github.com/rkosmel}{\texttt{github.com/rkosmel}}
@@ -39,14 +42,25 @@
 \vspace{1.5mm}
 
 \section*{Resumo}
-Desenvolvedor Full Stack Júnior com experiência em aplicações web em produção e atuação atual em desenvolvimento, requisitos, documentação, discovery e backlog. Stack principal: TypeScript, React/Next.js, Node.js, PostgreSQL, AWS e Azure DevOps; uso IA como apoio supervisionado para análise e documentação.
+Hoje atuo em um SaaS de saúde web e mobile, do requisito à publicação, com TypeScript, Next.js, React, Node.js e PostgreSQL. Também fundei a Kosmel Studios, estúdio indie de jogos, onde desenvolvo o ROLL CALL em Unity e C\#. Uso IA como ferramenta, não como substituta de entendimento técnico, sempre com revisão e testes.
 
 \section*{Experiência}
-\textbf{Desenvolvedor Full Stack Júnior PJ} --- ControlLed \hfill Abr 2026 -- Atual \\
+\textbf{Desenvolvedor Full Stack} --- Control Led \hfill Abr 2026 -- Atual \\
 \begin{itemize}
-    \item Apoio em discovery, definição de MVP, organização de requisitos e documentação funcional/técnica de alto nível.
-    \item Criação e revisão de SRS, FRD, user stories, critérios de aceitação, matrizes de priorização e apresentações.
-    \item Estruturação de backlog no Azure DevOps e uso supervisionado de IA para análise de transcrições, síntese de decisões e revisão de documentos.
+    \item SaaS de saúde com versão web, apps para iOS e Android e área para clínicas. Atuação em todas as etapas: requisito, modelagem de dados, API, web, testes, revisão de código e publicação.
+    \item Web em Next.js e React: área do paciente, galeria e comparação de fotos ao longo do tempo, links de compartilhamento com código de acesso para médicos, console administrativo e telas de plano.
+    \item API em TypeScript (Bun, Hono, tRPC, Drizzle e PostgreSQL) em monorepo com Clean Architecture e SOLID. Testes unitários, de integração com banco real e de mutação, e CI/CD no Azure DevOps.
+    \item Privacidade e LGPD: exclusão completa de conta, remoção de metadados EXIF e GPS das fotos e histórico de atividade auditável.
+    \item Planos Free e Plus: regras, compras pelas lojas e configuração da App Store e do Google Play.
+    \item SRS, user stories, critérios de aceitação e backlog, em contato direto com o negócio e com o time técnico.
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{Fundador} --- Kosmel Studios (\href{https://kosmelstudios.com}{\texttt{kosmelstudios.com}}) \hfill Jul 2026 -- Atual \\
+\begin{itemize}
+    \item Estúdio independente de jogos, de duas pessoas. Programação, design e produção do ROLL CALL, o primeiro jogo do estúdio: terror psicológico em primeira pessoa, em Unity e C\#, em desenvolvimento para PC.
+    \item Processo do estúdio: backlog no Azure DevOps (épicos, features, histórias e tarefas), perto de 150 decisões de design documentadas e mais de 2 mil testes automatizados (EditMode, NUnit).
 \end{itemize}
 
 \vspace{1mm}
@@ -67,33 +81,26 @@ Desenvolvedor Full Stack Júnior com experiência em aplicações web em produç
 \end{itemize}
 
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r}
-    \textbf{McIntosh V8 --- Jogo mobile em Unity} & 2026 \\
-\end{tabular*}
-\begin{itemize}
-    \item Projeto pessoal em Unity/C\# com física de veículo, controles touch, pista infinita, tráfego procedural, áudio e pontuação.
-\end{itemize}
-
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r}
     \textbf{Compilador para linguagem C} & 2024 \\
 \end{tabular*}
 \begin{itemize}
-    \item Compilador em C para linguagem C-- com análise léxica, sintática e semântica, geração de código intermediário e processador RISC em Verilog.
+    \item Compilador em C para linguagem C-{}- com análise léxica, sintática e semântica, geração de código intermediário e processador RISC em Verilog.
 \end{itemize}
 
 \section*{Educação}
-\textbf{Universidade Federal de São Paulo (UNIFESP)} --- Engenharia de Computação (em andamento) \hfill 2024 -- Prev. Jun 2027 \\
+\textbf{Universidade Federal de São Paulo (UNIFESP)} --- Engenharia de Computação (em andamento) \hfill 2024 -- 2026 \\
 \textbf{Universidade Federal de São Paulo (UNIFESP)} --- Bacharelado em Ciência e Tecnologia (BCT) \hfill 2021 -- 2023
 
 \section*{Habilidades}
 \begin{itemize}
-    \item \textbf{Web}: TypeScript/JavaScript, React, Next.js, Node.js, Express, HTML5, CSS3, Tailwind CSS, REST APIs
-    \item \textbf{Dados, Cloud \& DevOps}: SQL, PostgreSQL, Prisma, DBeaver, AWS, Docker, Nginx, Linux
-    \item \textbf{Produto, Requisitos \& IA}: discovery, SRS, FRD, user stories, critérios de aceitação, backlog, Azure DevOps, análise de transcrições, síntese de decisões
-    \item \textbf{Outros}: Python, C/C++, Unity, C\#, URP, Input System, física de veículos
+    \item \textbf{Web e back-end}: TypeScript, Next.js, React, Node.js, Bun, tRPC, Hono, Zod, NextAuth, Stripe, Astro
+    \item \textbf{Dados, Cloud \& DevOps}: PostgreSQL, Redis, Drizzle, Prisma, Docker, Linux, AWS, Nginx, Azure DevOps
+    \item \textbf{Práticas}: Clean Architecture, SOLID, testes automatizados, revisão de código, CI/CD, SRS, user stories, backlog
+    \item \textbf{Jogos}: Unity, C\#, testes em EditMode com NUnit
 \end{itemize}
 
 \section*{Idiomas}
-Português (Nativo) \textbar{} Inglês (Avançado -- leitura técnica e comunicação)
+Português (Nativo) \textbar{} Inglês (Fluente)
 
 \section*{Atividades}
 Capitão do time de basquete universitário, com experiência em organização de treinos, comunicação de grupo e participação em competições.
