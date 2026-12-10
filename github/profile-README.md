@@ -64,6 +64,16 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 - **[🌐 kosmelstudios.com](https://kosmelstudios.com)** · **[📷 Instagram](https://www.instagram.com/kosmelstudios/)**
 - **[📖 Case Study](https://github.com/rkosmel/portfolio-roberto/blob/main/case-studies/kosmel-studios-roll-call.md)**
 
+### 🎄 Pisca-Pisca - Extensão do GNOME Shell
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://gjs.guide/)
+[![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-4A86CF?style=flat-square&logo=gnome&logoColor=white)](https://www.gnome.org/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
+
+- **Pisca-piscas de Natal** sob a barra superior e enrolados na Ubuntu Dock, com quatro modelos de luz, efeitos de controlador, contagem à meia-noite e piscadas nas notificações
+- **Feita com o Claude Code**: as ideias e as decisões são minhas, e o código foi gerado por IA
+- **Código aberto** (GPL), versão 1.0.0 para o GNOME Shell 50
+- **[💻 Repositório](https://github.com/rkosmel/pisca-pisca)** · **[📖 Case Study](https://github.com/rkosmel/portfolio-roberto/blob/main/case-studies/pisca-pisca-gnome-extension.md)**
+
 ### 🩺 Trabalho atual - SaaS de saúde web e mobile
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
