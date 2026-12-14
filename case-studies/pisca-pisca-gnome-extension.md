@@ -25,7 +25,7 @@
 - Licença: GPL-2.0-or-later
 
 ## Arquitetura (alto nível)
-- A extensão roda dentro do GNOME Shell 50 ou 51 (por exemplo, no Ubuntu 26.04 LTS ou 26.10, ou no Fedora 44 ou 45). Foi testada no GNOME 50.1, no Ubuntu 26.04 LTS, em Wayland, com a Ubuntu Dock; na 1.0.1, também no GNOME 51, num contêiner Docker com o Ubuntu 26.10, e com a Dash to Dock nos dois. Sem dock, só a barra superior ganha luzes.
+- A extensão roda dentro do GNOME Shell 50 ou 51 (por exemplo, no Ubuntu 26.04 LTS ou 26.10, ou no Fedora 44 ou 45). Foi testada no GNOME 50.1, no Ubuntu 26.04 LTS, em Wayland, com a Ubuntu Dock; na 1.0.1, também no GNOME 51.0, num contêiner Docker com o Ubuntu 26.10, e com a Dash to Dock nos dois. Sem dock, só a barra superior ganha luzes.
 - As luzes são camadas do próprio Shell, desenhadas em Cairo só quando algo muda (um ajuste, o efeito, o tamanho da dock). A animação não redesenha nada: altera a opacidade das camadas e, na chuva de meteoros, também a posição e o tamanho do pingo.
 - A dock enrolada usa duas camadas, uma acima e outra abaixo da dock, para o fio passar na frente e voltar por trás.
 - Um botão nas configurações rápidas liga e desliga as luzes; a janela de configurações, em GTK 4 e libadwaita, guarda os ajustes no GSettings.
