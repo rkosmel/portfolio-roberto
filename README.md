@@ -25,7 +25,7 @@ Desde abril de 2026, trabalho na Control Led em um SaaS de saúde com versão we
 
 Sou fundador da Kosmel Studios, um estúdio independente de jogos formado por duas pessoas, criado em julho de 2026. Lá faço a programação, o design e a produção do ROLL CALL, nosso primeiro jogo: um terror psicológico em primeira pessoa, em Unity e C#, em desenvolvimento para PC.
 
-Uso IA como ferramenta, não como substituta de entendimento técnico, e sempre com processo: entender o problema, revisar o que foi gerado, testar e validar antes de integrar.
+No trabalho, uso IA como ferramenta, não como substituta de entendimento técnico, e sempre com processo: entender o problema, revisar o que foi gerado, testar e validar antes de integrar.
 
 ## Como Usar Este Portfólio
 
