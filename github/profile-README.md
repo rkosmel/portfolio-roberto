@@ -69,9 +69,9 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 [![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-4A86CF?style=flat-square&logo=gnome&logoColor=white)](https://www.gnome.org/)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
 
-- **Pisca-piscas de Natal** sob a barra superior e enrolados na Ubuntu Dock, com quatro modelos de luz, efeitos de controlador, contagem à meia-noite e piscadas nas notificações
+- **Pisca-piscas de Natal** sob a barra superior e enrolados na dock, com quatro modelos de luz, efeitos de controlador, contagem à meia-noite e piscadas nas notificações
 - **Feita com o Claude Code**: as ideias e as decisões são minhas, e o código foi gerado por IA
-- **Código aberto** (GPL), versão 1.0.0 para o GNOME Shell 50
+- **Código aberto** (GPL), versão 1.0.1 para o GNOME Shell 50 e 51, com a Ubuntu Dock ou a Dash to Dock
 - **[💻 Repositório](https://github.com/rkosmel/pisca-pisca)** · **[📖 Case Study](https://github.com/rkosmel/portfolio-roberto/blob/main/case-studies/pisca-pisca-gnome-extension.md)**
 
 ### 🩺 Trabalho atual - SaaS de saúde web e mobile

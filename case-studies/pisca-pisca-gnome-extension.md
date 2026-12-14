@@ -5,10 +5,10 @@
 *Papel de parede: Winter Grand Triangle, de Hajime Mizuno ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br)), com as luzes e as legendas por cima.*
 
 ## Contexto
-- O Pisca-Pisca é uma extensão do GNOME Shell com pisca-piscas de Natal sob a barra superior e enrolados na Ubuntu Dock.
+- O Pisca-Pisca é uma extensão do GNOME Shell com pisca-piscas de Natal sob a barra superior e enrolados na dock (a Ubuntu Dock ou a Dash to Dock).
 - Tem quatro modelos (lâmpadas, fio de fada, cascata e chuva de meteoros), efeitos como os de um controlador de verdade, contagem à meia-noite e piscadas nas notificações.
 - O objetivo, nas palavras do post no LinkedIn: "trazer o clima natalino para o sistema de forma integrada, sem comprometer a experiência de uso. As luzes acompanham a barra superior e se enrolam entre os ícones da dock, simulando um pisca-pisca de verdade."
-- Código aberto: https://github.com/rkosmel/pisca-pisca · versão 1.0.0: https://github.com/rkosmel/pisca-pisca/releases/tag/v1.0.0
+- Código aberto: https://github.com/rkosmel/pisca-pisca · versão 1.0.1: https://github.com/rkosmel/pisca-pisca/releases/tag/v1.0.1
 
 ## Meu papel
 - Projeto pessoal, feito com o Claude Code. No post do LinkedIn: "Durante o desenvolvimento, utilizei o Claude Code para a geração do código, conduzindo a concepção, as decisões de design, os testes e os refinamentos da extensão."
@@ -25,7 +25,7 @@
 - Licença: GPL-2.0-or-later
 
 ## Arquitetura (alto nível)
-- A extensão roda dentro do GNOME Shell 50 (testada no GNOME 50.1, no Ubuntu 26.04 LTS, em Wayland, com a Ubuntu Dock).
+- A extensão roda dentro do GNOME Shell 50 ou 51 (por exemplo, no Ubuntu 26.04 LTS ou 26.10, ou no Fedora 44 ou 45). Foi testada no GNOME 50.1, no Ubuntu 26.04 LTS, em Wayland, com a Ubuntu Dock; na 1.0.1, também no GNOME 51, num contêiner Docker com o Ubuntu 26.10, e com a Dash to Dock nos dois. Sem dock, só a barra superior ganha luzes.
 - As luzes são camadas do próprio Shell, desenhadas em Cairo só quando algo muda (um ajuste, o efeito, o tamanho da dock). A animação não redesenha nada: altera a opacidade das camadas e, na chuva de meteoros, também a posição e o tamanho do pingo.
 - A dock enrolada usa duas camadas, uma acima e outra abaixo da dock, para o fio passar na frente e voltar por trás.
 - Um botão nas configurações rápidas liga e desliga as luzes; a janela de configurações, em GTK 4 e libadwaita, guarda os ajustes no GSettings.
@@ -40,6 +40,7 @@
 
 ## Resultados
 - Versão 1.0.0 pública desde 07/12/2026, instalável pelo zip da versão, com README em português e em inglês.
+- Versão 1.0.1 em 14/12/2026, com o mesmo código: só a lista de versões do GNOME mudou, para incluir o 51.
 - A extensão não está no catálogo oficial (extensions.gnome.org): as regras de revisão de lá não aceitam extensão gerada por IA, e o README diz isso abertamente.
 
 ## Lições / O que eu melhoraria
