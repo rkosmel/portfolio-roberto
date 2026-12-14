@@ -124,7 +124,7 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 - **Planos e assinaturas**: compras pelas lojas e configuração da App Store e do Google Play
 - **Produto**: SRS, user stories, critérios de aceitação e backlog, em contato direto com o negócio e com o time técnico
 - **Jogos**: Unity e C#, testes automatizados em EditMode (NUnit) e registro de decisões de design
-- **IA com processo**: uso IA como ferramenta, não como substituta de entendimento técnico, sempre com revisão, testes e QA antes de integrar
+- **IA com processo**: no trabalho, uso IA como ferramenta, não como substituta de entendimento técnico, sempre com revisão, testes e QA antes de integrar
 
 ---
 
