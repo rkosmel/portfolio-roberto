@@ -59,8 +59,8 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 - **Kosmel Studios**: estúdio indie de jogos que fundei em julho de 2026, formado por duas pessoas
 - **ROLL CALL**, o primeiro jogo do estúdio: terror psicológico em primeira pessoa, em desenvolvimento para PC
 - **Premissa**: *Um emprego temporário numa escola afastada. Você dá aula, corrige provas e faz a chamada. Mais um dia de aula. Ou pelo menos deveria ser.*
-- **Faço a programação, o design e a produção**, com backlog no Azure DevOps (épicos, features, histórias e tarefas) e perto de 150 decisões de design documentadas
-- **Mais de 2 mil testes automatizados** (EditMode, NUnit); o código é privado
+- **Faço a programação, o design e a produção**, com backlog no Azure DevOps (épicos, features, histórias e tarefas) e mais de 170 decisões documentadas
+- **Mais de 3.300 testes automatizados** (EditMode, NUnit); o código é privado
 - **[🌐 kosmelstudios.com](https://kosmelstudios.com)** · **[📷 Instagram](https://www.instagram.com/kosmelstudios/)**
 - **[📖 Case Study](https://github.com/rkosmel/portfolio-roberto/blob/main/case-studies/kosmel-studios-roll-call.md)**
 
