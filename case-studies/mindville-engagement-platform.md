@@ -6,7 +6,7 @@
 - O desafio era evoluir a plataforma sem quebrar os fluxos críticos.
 
 ## Meu papel
-- Trabalhei no painel e no back-end, em funcionalidades novas e em manutenção, incluindo o login e a integração entre os dois.
+- Trabalhei no painel e no back-end, em funcionalidades e em manutenção, incluindo o login e as integrações.
 - No banco de dados (PostgreSQL), ajudei a melhorar a performance das consultas e a diagnosticar problemas.
 
 ## Stack
@@ -21,14 +21,14 @@
 
 ## Desafios e decisões
 - **Mudanças pequenas num produto que já existia.** Havia fluxos críticos que não podiam quebrar. Eu lia o código que já estava lá antes de mexer, entregava em partes e refatorava aos poucos.
-- **Dados de cada empresa separados.** A plataforma é multi-tenant: várias empresas usam o mesmo sistema, e uma não pode ver os dados da outra. Os endpoints são protegidos com chave por tenant e JWT, e o trabalho no login e nas integrações precisava respeitar isso.
+- **Uma plataforma para várias empresas (multi-tenant).** Uma empresa não pode ver os dados da outra. Trabalhei com essa separação e com a segurança dos endpoints, que usa, por exemplo, chaves por tenant e JWT.
 - **Diagnóstico pela ordem do impacto.** Parte do trabalho era investigar problemas, no código e no banco. Eu começava pelos que mais afetavam o uso.
 
 ## Resultados
 - Funcionalidades entregues aos poucos, no painel e no back-end, com a plataforma estável.
-- Melhoria de performance nas consultas ao banco.
+- Apoio na performance das consultas e na investigação de problemas.
 
 ## Lições / O que eu melhoraria
-- Saí mais consistente em ler uma base de código que eu não escrevi e em mudá-la por partes.
+- Fiquei mais consistente em ler código que eu não escrevi e em refatorar por partes.
 - Criaria mais documentação de arquitetura, para quem chega ao projeto.
 - Aumentaria a cobertura de testes nos fluxos mais sensíveis: login e regras de acesso.

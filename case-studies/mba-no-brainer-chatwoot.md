@@ -1,9 +1,9 @@
-# MBA No Brainer — Chatwoot em AWS com integração WhatsApp
+# MBA No Brainer — Chatwoot na AWS, integrado ao WhatsApp
 
 ## Contexto
 - A MBA No Brainer queria melhorar a comunicação com alunos e professores, e precisava de um sistema de atendimento pelo WhatsApp.
 - A empresa já usava a AWS, e a solução tinha de entrar nessa infraestrutura.
-- Cuidei do projeto no meu [estágio full stack na empresa](./mba-no-brainer.md), de abril a dezembro de 2025, da escolha da ferramenta à operação.
+- Cuidei do projeto da escolha da ferramenta à operação, no meu [estágio full stack na empresa](./mba-no-brainer.md), de abril a dezembro de 2025.
 
 ## Meu papel
 - Pesquisei ferramentas open source e escolhi o Chatwoot.
@@ -26,16 +26,16 @@
 - Os professores entram por um endereço único.
 
 ## Desafios e decisões
-- **Uma ferramenta open source na AWS da empresa.** As alternativas pagas perdiam no custo-benefício. Comparei opções open source, escolhi o Chatwoot e instalei na AWS, que a empresa já usava.
-- **Banco e arquivos fora da máquina da aplicação.** As conversas e os arquivos não podiam depender da EC2. O banco ficou no RDS e os arquivos, no S3: os dados duram mais que a máquina, e cada parte cuida de uma coisa só.
-- **Uma migração com caminho de volta.** Trocar de ambiente trazia o risco de perder dados e de deixar o atendimento parado. O runbook previa `pg_dump` e `pg_restore` numa janela curta de manutenção, validação depois do restore, sincronização dos arquivos no S3 e uma estratégia de rollback. A rede entre os ambientes tinha limites, e eles definiram de onde rodar o dump e o restore.
-- **Acesso restrito, e fácil para quem atende.** Quem atende são os professores. Configurei acessos restritos para eles, com um endereço único e as credenciais organizadas.
+- **Uma ferramenta open source, na AWS da empresa.** O motivo foi o custo-benefício em relação às alternativas pagas. Comparei ferramentas open source, escolhi o Chatwoot e instalei na AWS, que a empresa já usava.
+- **Banco e arquivos fora da máquina da aplicação.** Os motivos foram a durabilidade dos dados e a separação de responsabilidades. O banco ficou no RDS e os arquivos, no S3, e nenhum dos dois depende da EC2.
+- **Uma migração com plano de rollback.** Trocar de ambiente trazia o risco de perder dados. O runbook previa `pg_dump` e `pg_restore` numa janela curta de manutenção, validação depois do restore, sincronização dos arquivos no S3 e uma estratégia de rollback. Os limites de rede entre os ambientes entraram na escolha de onde rodar o dump e o restore.
+- **Acesso restrito para quem atende.** Quem atende são os professores. Configurei acessos restritos para eles, com um endereço único.
 
 ## Resultados
 - Chatwoot em produção, com os professores atendendo pelo WhatsApp Business.
 - Runbook da migração escrito, com os passos e as verificações.
 
 ## Lições / O que eu melhoraria
-- Automatizaria o deploy, a manutenção e o runbook com scripts idempotentes, que podem rodar de novo sem estragar nada.
-- Padronizaria logs e métricas, para diagnosticar mais rápido, e definiria uma estratégia de backup.
+- Automatizaria o deploy, a manutenção e o runbook com scripts idempotentes, que dão o mesmo resultado quando rodam de novo.
+- Padronizaria logs e métricas, para diagnosticar mais rápido, e reforçaria a estratégia de backup e recuperação.
 - Escrever esse runbook me deu muita base em cloud e DevOps.
