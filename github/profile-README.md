@@ -70,7 +70,7 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
 
 - **Pisca-piscas de Natal** sob a barra superior e enrolados na dock, com quatro modelos de luz, efeitos de controlador, contagem à meia-noite e piscadas nas notificações
-- **Feita com o Claude Code**: as ideias e as decisões são minhas, e o código foi gerado por IA
+- **Do conceito ao lançamento**: concepção, design, testes e refinamentos, com IA como ferramenta no desenvolvimento
 - **Código aberto** (GPL), versão 1.0.1 para o GNOME Shell 50 e 51, com a Ubuntu Dock ou a Dash to Dock
 - **[💻 Repositório](https://github.com/rkosmel/pisca-pisca)** · **[📖 Case Study](https://github.com/rkosmel/portfolio-roberto/blob/main/case-studies/pisca-pisca-gnome-extension.md)**
 
@@ -124,7 +124,7 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 - **Planos e assinaturas**: compras pelas lojas e configuração da App Store e do Google Play
 - **Produto**: SRS, user stories, critérios de aceitação e backlog, em contato direto com o negócio e com o time técnico
 - **Jogos**: Unity e C#, testes automatizados em EditMode (NUnit) e registro de decisões de design
-- **IA com processo**: no trabalho, uso IA como ferramenta, não como substituta de entendimento técnico, sempre com revisão, testes e QA antes de integrar
+- **IA com processo**: uso IA como ferramenta, não como substituta de entendimento técnico, sempre com revisão, testes e QA antes de integrar
 
 ---
 
