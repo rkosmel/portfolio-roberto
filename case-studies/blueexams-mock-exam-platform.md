@@ -25,10 +25,10 @@
 - As imagens ficam no S3, e a aplicação roda numa EC2, servida pelo Nginx.
 
 ## Desafios e decisões
-- **Uma tela que se comporta como a prova.** A premissa do produto era replicar a experiência do EA. O simulado tem cronômetro, calculadora e a mesma navegação do começo ao fim, e dá para pausar e retomar.
-- **Progresso salvo sozinho.** O risco era perder, no meio de um simulado, o que já tinha sido respondido. As respostas e o tempo de cada questão são salvos automaticamente, e a sessão volta de onde parou.
-- **Um resultado que serve para estudar.** A nota sozinha não mostra o que revisar. A correção é questão a questão, com o tempo gasto em cada uma, filtros e marcação para rever depois. O painel mostra o percentil, o desempenho por seção, a comparação com as tentativas anteriores e um gráfico que cruza tempo e acerto. Uma calculadora própria dá a pontuação do EA na hora.
-- **O acesso segue a assinatura.** Num produto por assinatura, login, cobrança e acesso precisam andar juntos. O NextAuth cuida do login e do controle de acesso, e o Stripe, da cobrança e do status da assinatura.
+- **Uma experiência parecida com a da prova.** Replicar a experiência do EA era a premissa do produto. O simulado tem cronômetro, calculadora e navegação consistente, e dá para pausar e retomar.
+- **Progresso salvo automaticamente.** O risco era perder, no meio de um simulado, o que já tinha sido respondido. As respostas e o tempo de cada questão ficam salvos, e a sessão volta de onde parou.
+- **Correção e painel para quem estuda.** A plataforma precisava dar feedback e acompanhamento. A correção é questão a questão, com o tempo gasto em cada uma, filtros e marcação para rever depois. O painel mostra o desempenho por seção, a comparação com as tentativas anteriores e um gráfico que cruza tempo e acerto. Um algoritmo próprio calcula a pontuação EA do simulado e o percentil.
+- **Controle de acesso para assinantes.** O acesso à plataforma depende da assinatura. O NextAuth cuida do login e do controle de acesso, e o Stripe, da cobrança e do status da assinatura.
 - **Em produção, primeiro o que afeta o usuário.** O produto precisava de entregas rápidas e de estabilidade ao mesmo tempo. Quando aparecia um problema no ar, eu começava pelo que mais atrapalhava quem estava usando.
 
 ## Resultados
@@ -38,5 +38,5 @@
 
 ## Lições / O que eu melhoraria
 - Criaria uma suíte de testes automatizados para os fluxos críticos: login, assinatura e simulado.
-- Teria painéis e alertas de produção, para diagnosticar mais rápido.
+- Deixaria a observabilidade mais completa, com painéis e alertas, para diagnosticar mais rápido.
 - A parte de que mais gostei foi juntar produto e engenharia: entender o que precisava ser entregue e transformar num sistema funcionando.
