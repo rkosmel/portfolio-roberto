@@ -1,77 +1,38 @@
-# MBA No Brainer — Sistema de Automação de Ranking
+# MBA No Brainer — Automação do ranking (Zapier + AWS)
 
 ## Contexto
-Durante meu estágio na MBA No Brainer, fui responsável por desenvolver e manter um sistema completo de automação para o ranking de gamificação da plataforma. O objetivo era computar automaticamente pontos dos alunos com base em diversas atividades e desafios, criando um ambiente competitivo e engajador.
+- O ranking dos alunos da MBA No Brainer somava pontos de várias fontes: desafios diários, tarefas entregues no prazo, estudos em grupo, interações com a plataforma e conquistas.
+- O cálculo era manual: demorava, dava margem a erro e não acompanhava o crescimento da base de alunos.
+- No meu [estágio full stack na empresa](./mba-no-brainer.md), de abril a dezembro de 2025, fui responsável por automatizar esse cálculo e por manter a automação.
 
-## Desafio
-O sistema de ranking da MBA No Brainer precisava computar pontos de múltiplas fontes:
-- Desafios diários completados
-- Tarefas entregues nos prazos
-- Participação em estudos em grupo
-- Interações com a plataforma
-- Conquistas e badges
+## Meu papel
+- Desenvolvi e mantive os fluxos no Zapier que calculam os pontos.
+- Implementei na AWS um sistema complementar, com filas e funções em Python.
+- Montei o acompanhamento: registro das execuções, avisos de falha e verificação dos pontos.
 
-O processo manual era demorado, propenso a erros e não escalável para o crescimento da base de alunos.
+## Stack
+- Automação: Zapier, com webhooks e APIs REST
+- IA nos fluxos: OpenAI e Claude, para analisar o conteúdo das participações
+- Processamento: AWS SQS e AWS Lambda (Python)
+- Banco de dados: PostgreSQL, no AWS RDS
+- Monitoramento: AWS CloudWatch
 
-## Minha Contribuição
+## Arquitetura (alto nível)
+- No Zapier ficam os fluxos com condições e ramificações, como o dos desafios diários e o dos estudos em grupo.
+- Na AWS, os eventos da plataforma entram em filas no SQS. Funções Lambda processam os eventos em paralelo e aplicam as regras de pontos.
+- O resultado é gravado no PostgreSQL (RDS), e o painel do ranking se atualiza.
 
-### Automação com Zapier
-Desenvolvi múltiplas automações complexas no Zapier:
-
-**Arquitetura de Workflows:**
-- **Multi-step workflows**: Sequências de 10+ passos com lógica condicional
-- **Branching logic**: Ramificações baseadas em tipo de atividade e perfil do aluno
-- **AI agents**: Integração com agentes de IA para análise qualitativa de participações
-- **Error handling**: Tratamento robusto de falhas e retry automático
-- **Rate limiting**: Controle de volume para não sobrecarregar APIs
-
-**Workflows Principais:**
-1. **Daily Challenge Processing**: Monitoramento de conclusões de desafios diários e cálculo automático de pontos com base na dificuldade e tipo de desafio.
-2. **Group Study Analytics**: Análise de participações em estudos em grupo e atribuição de pontos colaborativos baseados no tamanho do grupo e nível de engajamento.
-
-### Automação com AWS Lambda
-Para maior escalabilidade e controle, implementei um sistema complementar em AWS:
-
-**Arquitetura Serverless:**
-- **AWS SQS**: Filas para processamento assíncrono de eventos
-- **AWS Lambda**: Funções serverless para computação de pontos
-- **PostgreSQL RDS**: Banco de dados relacional para ranking
-- **CloudWatch**: Monitoramento e logging das automações
-
-**Processo:**
-1. Eventos da plataforma são publicados em filas SQS
-2. Lambda functions processam eventos em paralelo
-3. Regras de negócio aplicadas para cálculo de pontos
-4. Resultados persistidos em PostgreSQL RDS
-5. Dashboard atualizado em tempo real
-
-## Tecnologias Utilizadas
-
-### Zapier
-- **Advanced Workflows**: Multi-step com branching e conditional logic
-- **AI Integration**: OpenAI e Claude para análise de conteúdo
-- **API Integrations**: REST APIs, webhooks, database connections
-- **Error Handling**: Retry mechanisms e fallback strategies
-
-### AWS
-- **AWS Lambda**: Python para funções serverless
-- **AWS SQS**: Message queues para processamento assíncrono
-- **PostgreSQL RDS**: Banco de dados relacional para ranking
-- **AWS CloudWatch**: Monitoramento e alerting
-
-### Monitoramento e Debugging
-- **Logging**: Registro detalhado de todas as execuções
-- **Alerting**: Notificações automáticas para falhas
-- **Performance Tracking**: Métricas de tempo de processamento
-- **Data Validation**: Verificação de consistência dos pontos
+## Desafios e decisões
+- **Regras por tipo de atividade.** Um desafio diário e um estudo em grupo não valem pontos do mesmo jeito. Os fluxos se dividem pelo tipo de atividade e pelo perfil do aluno. No desafio contam a dificuldade e o tipo; no estudo em grupo, o tamanho do grupo e o engajamento.
+- **IA na análise das participações.** Essa parte pede uma análise qualitativa do conteúdo, e os fluxos usam a OpenAI e o Claude para isso.
+- **Fluxos preparados para falhas.** Alguns têm mais de dez passos e dependem de APIs externas, e qualquer passo pode falhar. O fluxo tenta de novo sozinho ou segue por um caminho alternativo, controla o volume de chamadas para não sobrecarregar as APIs e avisa quando algo dá errado. Cada execução fica registrada, e os pontos passam por uma verificação de consistência.
+- **Parte do cálculo na AWS.** O objetivo era aguentar mais volume e ter mais controle. O SQS recebe os eventos, o Lambda calcula em paralelo e o CloudWatch guarda os registros.
 
 ## Resultados
-- Sistema de automação funcional processando múltiplos tipos de atividades e desafios dos alunos.
-- Redução significativa no tempo manual de processamento do ranking.
-- Integração bem-sucedida entre Zapier (workflows) e AWS (serverless).
-- Ranking atualizado em tempo real com zero erros manuais.
+- O ranking passou a se atualizar sozinho, com pontos de vários tipos de atividade.
+- O tempo de trabalho manual no ranking caiu.
 
-## Lição / O que eu melhoraria
-- Implementar testes automatizados para validar todas as regras de negócio do ranking.
-- Criar dashboard de monitoramento específico para as automações.
-- Documentar mais detalhadamente os workflows para facilitar manutenção.
+## Lições / O que eu melhoraria
+- Criaria testes automatizados para todas as regras de pontos.
+- Faria um painel só para acompanhar as automações.
+- Documentaria os fluxos com mais detalhe, para facilitar a manutenção.

@@ -6,9 +6,9 @@ Privacidade faz parte do meu dia a dia: trabalho com dados de saúde e com a LGP
 
 Uso IA como ferramenta de produtividade e clareza, não como substituta de entendimento técnico. No desenvolvimento, isso vem sempre com processo: entender o problema, revisar o que foi gerado, testar e validar antes de integrar.
 
-Antes da Control Led, estagiei na MBA No Brainer / Blue Exams / The Mindville, participando de aplicações web em produção com Next.js, React, Node.js, PostgreSQL, Prisma, NextAuth, Stripe, AWS, Linux, Nginx e Docker. Contribuí em frentes como plataforma de simulados por assinatura, landing page, integrações, Chatwoot e rotinas de deploy e operação.
+Antes da Control Led, estagiei na MBA No Brainer / Blue Exams / The Mindville, participando de aplicações web em produção com Next.js, React, Node.js, PostgreSQL, Prisma, NextAuth, Stripe, AWS, Linux, Nginx e Docker. Construí do zero uma plataforma de simulados por assinatura e contribuí em frentes como landing page, integrações, Chatwoot e rotinas de deploy e operação.
 
-Também sou fundador da Kosmel Studios, um estúdio independente de jogos formado por duas pessoas, onde faço a programação, o design e a produção do ROLL CALL, nosso primeiro jogo: um terror psicológico em primeira pessoa, em Unity e C#, em desenvolvimento para PC. No estúdio, o processo inclui backlog no Azure DevOps, perto de 150 decisões de design documentadas e mais de 2 mil testes automatizados.
+Também sou fundador da Kosmel Studios, um estúdio independente de jogos formado por duas pessoas, onde faço a programação, o design e a produção do ROLL CALL, nosso primeiro jogo: um terror psicológico em primeira pessoa, em Unity e C#, em desenvolvimento para PC. No estúdio, o processo inclui backlog no Azure DevOps, mais de 170 decisões documentadas e mais de 3.300 testes automatizados.
 
 Tenho perfil autodidata e mão na massa. Gosto de entender o problema antes de codar, transformar informação solta em backlog acionável e evoluir fundamentos de engenharia de software, como arquitetura (Clean Architecture), SOLID, design patterns, modelagem de dados e integração segura entre sistemas.
 
