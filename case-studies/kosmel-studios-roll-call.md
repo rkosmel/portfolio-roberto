@@ -6,7 +6,7 @@
 - Premissa pública: "Um emprego temporário numa escola afastada. Você dá aula, corrige provas e faz a chamada. Mais um dia de aula. Ou pelo menos deveria ser."
 - O desafio do processo é manter o escopo visível e mudar o jogo com segurança.
 - O código é privado. Este case study cobre o contexto público e o processo.
-- Site: https://kosmelstudios.com · Instagram: https://www.instagram.com/kosmelstudios/
+- Site: https://kosmelstudios.com · X: https://x.com/kosmelstudios
 
 ## Meu papel
 - Fundador do estúdio. Faço a programação, o design e a produção do ROLL CALL, usando IA como ferramenta no desenvolvimento.
@@ -36,7 +36,7 @@
 ## Resultados
 - ROLL CALL em desenvolvimento para PC.
 - Em dezembro de 2026: mais de 170 decisões registradas e mais de 3.300 testes automatizados.
-- Site do estúdio em kosmelstudios.com, em português e inglês, e perfil no Instagram (@kosmelstudios).
+- Site do estúdio em kosmelstudios.com, em português e inglês, e perfis no X, no Facebook e no LinkedIn.
 
 ## Lições / O que eu melhoraria
 - Backlog, decisões documentadas e testes automatizados também funcionam num estúdio pequeno.

@@ -6,7 +6,7 @@
 - O código é da empresa e não é público. Este case study fica na arquitetura e nas decisões.
 
 ## Meu papel
-- Modelei o domínio e o banco de dados, estruturei as questões e construí as telas e os fluxos principais: login, painel, prova, resultados e configurações.
+- Construí a plataforma do zero: modelei o domínio e o banco de dados, estruturei as questões e fiz as telas e os fluxos principais (login, painel, prova, resultados e configurações).
 - Integrei a autenticação (NextAuth) e a cobrança por assinatura (Stripe).
 - Criei e mantive o banco de questões dos 11 simulados, com rotinas para inserir e atualizar o conteúdo.
 - Fiz o deploy na AWS e cuidei da plataforma em produção, do diagnóstico à correção dos problemas.
@@ -32,7 +32,7 @@
 - **Em produção, primeiro o que afeta o usuário.** O produto precisava de entregas rápidas e de estabilidade ao mesmo tempo. Quando aparecia um problema no ar, eu começava pelo que mais atrapalhava quem estava usando.
 
 ## Resultados
-- Plataforma em produção, com mais de 20 usuários ativos.
+- Plataforma em produção, que chegou a ter mais de 20 usuários ativos.
 - R$ 1.000 de receita já no primeiro mês de operação.
 - 11 simulados completos, com as seções IR, Verbal e Quant.
 
