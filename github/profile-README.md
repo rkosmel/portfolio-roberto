@@ -59,9 +59,9 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 - **Kosmel Studios**: estúdio indie de jogos que fundei em julho de 2026, formado por duas pessoas
 - **ROLL CALL**, o primeiro jogo do estúdio: terror psicológico em primeira pessoa, em desenvolvimento para PC
 - **Premissa**: *Um emprego temporário numa escola afastada. Você dá aula, corrige provas e faz a chamada. Mais um dia de aula. Ou pelo menos deveria ser.*
-- **Faço a programação, o design e a produção**, com backlog no Azure DevOps (épicos, features, histórias e tarefas) e perto de 150 decisões de design documentadas
-- **Mais de 2 mil testes automatizados** (EditMode, NUnit); o código é privado
-- **[🌐 kosmelstudios.com](https://kosmelstudios.com)** · **[📷 Instagram](https://www.instagram.com/kosmelstudios/)**
+- **Faço a programação, o design e a produção**, com backlog no Azure DevOps (épicos, features, histórias e tarefas) e mais de 170 decisões documentadas
+- **Mais de 3.300 testes automatizados** (EditMode, NUnit); o código é privado
+- **[🌐 kosmelstudios.com](https://kosmelstudios.com)** · **[𝕏 @kosmelstudios](https://x.com/kosmelstudios)**
 - **[📖 Case Study](https://github.com/rkosmel/portfolio-roberto/blob/main/case-studies/kosmel-studios-roll-call.md)**
 
 ### 🎄 Pisca-Pisca - Extensão do GNOME Shell
@@ -90,8 +90,8 @@ Estudo Engenharia de Computação na UNIFESP, onde também concluí o Bacharelad
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)](https://aws.amazon.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-- **Participação na construção 0→1** de uma plataforma com autenticação, pagamentos e métricas
-- **Apoio em produção** com AWS, PostgreSQL, Prisma, NextAuth e Stripe
+- **Construída por mim, do zero à produção**: modelagem, telas, autenticação, pagamentos e métricas
+- **Em produção** com AWS, PostgreSQL, Prisma, NextAuth e Stripe
 - **[📖 Case Study Completo](https://github.com/rkosmel/portfolio-roberto/blob/main/case-studies/blueexams-mock-exam-platform.md)**
 
 ### 🏢 The Mindville - Produto B2B (Monorepo)

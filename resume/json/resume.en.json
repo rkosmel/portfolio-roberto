@@ -50,8 +50,8 @@
       "highlights": [
         "ROLL CALL: first-person psychological horror game in Unity and C#, in development for PC.",
         "Backlog in Azure DevOps with epics, features, stories and tasks.",
-        "Nearly 150 documented design decisions.",
-        "More than 2,000 automated EditMode tests with NUnit.",
+        "More than 170 documented decisions.",
+        "More than 3,300 automated EditMode tests with NUnit.",
         "Studio website in Astro, in Portuguese and English."
       ]
     },

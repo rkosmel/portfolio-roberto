@@ -1,48 +1,42 @@
 # Blue Exams — Plataforma de simulados (assinatura)
 
 ## Contexto
-A Blue Exams precisava de uma plataforma web de simulados em formato de assinatura, com a premissa de replicar a experiência do Executive Assessment (EA) e permitir estudo com feedback e acompanhamento.
+- A Blue Exams precisava de uma plataforma web de simulados por assinatura. A premissa era replicar a experiência do Executive Assessment (EA) e dar feedback e acompanhamento a quem estuda.
+- Foi um dos projetos do meu [estágio full stack na MBA No Brainer](./mba-no-brainer.md), de abril a dezembro de 2025. A plataforma começou do zero e foi até a produção.
+- O código é da empresa e não é público. Este case study fica na arquitetura e nas decisões.
 
 ## Meu papel
-- Construção end-to-end (0→1) da plataforma web (modelagem do domínio e do banco, estrutura de questões, páginas/telas e fluxos principais).
-- Implementação de autenticação (NextAuth) e cobrança por assinatura (Stripe) com integração completa de pagamentos.
-- Criação e manutenção do conteúdo/banco de questões (11 simulados), com rotinas de inserção e atualização.
-- Deploy e operação em produção na AWS (EC2/RDS/S3), além de troubleshooting e correções com foco em estabilidade.
+- Construí a plataforma do zero: modelei o domínio e o banco de dados, estruturei as questões e fiz as telas e os fluxos principais (login, painel, prova, resultados e configurações).
+- Integrei a autenticação (NextAuth) e a cobrança por assinatura (Stripe).
+- Criei e mantive o banco de questões dos 11 simulados, com rotinas para inserir e atualizar o conteúdo.
+- Fiz o deploy na AWS e cuidei da plataforma em produção, do diagnóstico à correção dos problemas.
 
-## **Stack** (alto nível)
-- **Full-stack**: Next.js (App Router), React, TypeScript
-- **Autenticação**: NextAuth
-- **Pagamentos**: Stripe
-- **Banco de dados**: PostgreSQL
-- **ORM**: Prisma
-- **Infra/Cloud**: AWS (EC2, RDS, S3), Nginx
+## Stack
+- Aplicação: Next.js (App Router), React e TypeScript
+- Autenticação: NextAuth
+- Pagamentos: Stripe
+- Banco de dados: PostgreSQL, com Prisma
+- Infra/Cloud: AWS (EC2, RDS e S3) e Nginx
 
-## **Arquitetura** (alto nível)
-- Aplicação full-stack em Next.js, com rotas/handlers no próprio app.
-- Persistência em PostgreSQL (RDS) via Prisma.
-- Billing e status de assinatura via Stripe.
-- Assets (ex.: imagens) em S3 e aplicação servida via Nginx em EC2.
+## Arquitetura (alto nível)
+- Uma aplicação full stack em Next.js, com as rotas de API dentro do próprio app.
+- Os dados ficam no PostgreSQL (RDS), com acesso pelo Prisma.
+- A cobrança e o status da assinatura ficam com o Stripe.
+- As imagens ficam no S3, e a aplicação roda numa EC2, servida pelo Nginx.
 
-## **Principais features**
-- Banco de questões com 11 simulados completos (IR, Verbal, Quant).
-- Experiência "tipo prova": timer, pausa/retomar, calculadora e navegação consistente.
-- Salvamento automático de respostas/progresso (com rastreio de tempo) e retomada de sessão.
-- Question Review: comparação de respostas, tempo por questão, filtros e marcação para revisar depois.
-- **Analytics avançados**: percentil, breakdown por seção, comparação com tentativas anteriores, **correção questão a questão** e **gráficos de tempo vs acerto (Bubble Chart)** para análise detalhada de performance.
-- **Score Calculator**: algoritmo proprietário para calcular pontuação EA com ranking percentil em tempo real.
+## Desafios e decisões
+- **Uma experiência parecida com a da prova.** Replicar a experiência do EA era a premissa do produto. O simulado tem cronômetro, calculadora e navegação consistente, e dá para pausar e retomar.
+- **Progresso salvo automaticamente.** O risco era perder, no meio de um simulado, o que já tinha sido respondido. As respostas e o tempo de cada questão ficam salvos, e a sessão volta de onde parou.
+- **Correção e painel para quem estuda.** A plataforma precisava dar feedback e acompanhamento. A correção é questão a questão, com o tempo gasto em cada uma, filtros e marcação para rever depois. O painel mostra o desempenho por seção, a comparação com as tentativas anteriores e um gráfico que cruza tempo e acerto. Um algoritmo próprio calcula a pontuação EA do simulado e o percentil.
+- **Controle de acesso para assinantes.** O acesso à plataforma depende da assinatura. O NextAuth cuida do login e do controle de acesso, e o Stripe, da cobrança e do status da assinatura.
+- **Em produção, primeiro o que afeta o usuário.** O produto precisava de entregas rápidas e de estabilidade ao mesmo tempo. Quando aparecia um problema no ar, eu começava pelo que mais atrapalhava quem estava usando.
 
-## **Desafios e decisões**
-- Construir o produto 0→1, mantendo entregas rápidas sem abrir mão de estabilidade.
-- Modelagem de dados e controle de acesso para usuários assinantes.
-- UX "tipo prova": timer, pausa/retomar e salvamento automático para reduzir risco de perda de progresso.
-- Correções rápidas em produção e troubleshooting, priorizando impacto no usuário.
+## Resultados
+- Plataforma em produção, que chegou a ter mais de 20 usuários ativos.
+- R$ 1.000 de receita já no primeiro mês de operação.
+- 11 simulados completos, com as seções IR, Verbal e Quant.
 
-## **Resultados**
-- Plataforma funcional no modelo assinatura, com **20+ usuários ativos** e **receita de R$1.000 gerada já no primeiro mês de operação**, validando o modelo de negócio e o ciclo completo de construção até monetização.
-- Banco com 11 simulados completos e conteúdos estruturados.
-- Recursos de prova: timer, pausa/retomar, calculadora, salvamento automático de respostas e revisão detalhada de questões.
-- Dashboard de resultados com percentil, breakdown por seção, comparação com tentativas anteriores e análise de tempo por questão (ex.: Bubble Chart).
-
-## **Lição** / O que eu melhoraria
-- Criar suíte de testes automatizados cobrindo fluxos críticos (auth, assinatura, simulado).
-- Observabilidade mais completa (dashboards e alertas) para reduzir tempo de diagnóstico.
+## Lições / O que eu melhoraria
+- Criaria uma suíte de testes automatizados para os fluxos críticos: login, assinatura e simulado.
+- Deixaria a observabilidade mais completa, com painéis e alertas, para diagnosticar mais rápido.
+- A parte de que mais gostei foi juntar produto e engenharia: entender o que precisava ser entregue e transformar num sistema funcionando.
